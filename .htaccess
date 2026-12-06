@@ -1,0 +1,19 @@
+# Disable Directory Listing
+Options -Indexes
+
+# Protect Hidden Files
+<FilesMatch "^\.">
+    Require all denied
+</FilesMatch>
+
+# Block Direct Access to Sensitive Folders
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    RewriteRule ^(config|classes|database)/ - [F,L]
+</IfModule>
+
+# Protect Sensitive Files
+<FilesMatch "\.(sql|log|env|ini|bak|old|backup)$">
+    Require all denied
+</FilesMatch>

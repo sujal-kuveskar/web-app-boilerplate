@@ -1,0 +1,38 @@
+# Environment and sensitive files
+.env
+.env.*
+!.env.example
+
+# Database credentials
+config/database.php
+
+# Uploaded profile images
+uploads/profiles/*
+!uploads/profiles/.htaccess
+!uploads/profiles/.gitkeep
+
+# Backup files
+*.bak
+*.old
+*.backup
+*.tmp
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+.vscode/
+.idea/
+
+# Dependencies
+/vendor/
+/node_modules/
+
+# Temporary testing files
+test_db.php
+check_time.php

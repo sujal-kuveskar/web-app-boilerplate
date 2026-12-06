@@ -1,0 +1,15 @@
+# Disable PHP execution
+php_flag engine off
+
+# Block PHP and other executable scripts
+<FilesMatch "\.(php|php3|php4|php5|phtml|phar|cgi|pl|py|sh)$">
+    Require all denied
+</FilesMatch>
+
+# Prevent directory listing
+Options -Indexes
+
+# Prevent access to hidden files
+<FilesMatch "^\.">
+    Require all denied
+</FilesMatch>
