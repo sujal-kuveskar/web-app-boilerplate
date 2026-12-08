@@ -36,6 +36,35 @@ Designed to provide a structured foundation for building web applications with a
 - Protected Upload Directory
 - Apache `.htaccess` Security Rules
 
+## Screenshots
+
+### Login Page
+![Login Page](screenshots/login.png)
+
+### Admin Dashboard
+![Admin Dashboard](screenshots/admin-dashboard.png)
+
+### Manage Users
+![Manage Users](screenshots/manage-users.png)
+
+### Add User
+![Add User](screenshots/add-user.png)
+
+### Edit User
+![Edit User](screenshots/edit-user.png)
+
+### Registration Page
+![Registration Page](screenshots/register.png)
+
+### Manager Dashboard
+![Manager Dashboard](screenshots/manager-dashboard.png)
+
+### User Dashboard
+![User Dashboard](screenshots/user-dashboard.png)
+
+### User Profile
+![User Profile](screenshots/user-profile.png)
+
 ## Technology Stack
 
 | Technology | Purpose |
