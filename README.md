@@ -41,17 +41,11 @@ Designed to provide a structured foundation for building web applications with a
 ### Login Page
 ![Login Page](screenshots/login.png)
 
-### Admin Dashboard
-![Admin Dashboard](screenshots/admin-dashboard.png)
-
 ### Manage Users
 ![Manage Users](screenshots/manage-users.png)
 
 ### Add User
 ![Add User](screenshots/add-user.png)
-
-### Edit User
-![Edit User](screenshots/edit-user.png)
 
 ### Registration Page
 ![Registration Page](screenshots/register.png)
